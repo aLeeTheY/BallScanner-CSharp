@@ -11,7 +11,7 @@
     <!-- * Menu component -->
     <sys:String x:Key="LangRes_MenuComponent_BlockLabel">Menu</sys:String>
 
-    <sys:String x:Key="LangRes_MenuComponent_AccountManagmentBtn">Administration</sys:String>
+    <sys:String x:Key="LangRes_MenuComponent_AccountManagementBtn">Administration</sys:String>
     <sys:String x:Key="LangRes_MenuComponent_AccountBtn">Account</sys:String>
     <sys:String x:Key="LangRes_MenuComponent_ScanBtn">Scanning</sys:String>
     <sys:String x:Key="LangRes_MenuComponent_CalibrateBtn">Calibration</sys:String>

@@ -226,8 +226,8 @@ namespace BallScanner.MVVM.ViewModels.Add
                 Lastname = "-";
 
                 // Refresh datagrid
-                if (AccountManagmentVM.RefreshDataGrid.CanExecute(null))
-                    AccountManagmentVM.RefreshDataGrid.Execute(null);
+                if (AccountManagementVM.RefreshDataGrid.CanExecute(null))
+                    AccountManagementVM.RefreshDataGrid.Execute(null);
             }
             catch (Exception ex)
             {

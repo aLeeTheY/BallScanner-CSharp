@@ -14,8 +14,8 @@ namespace BallScanner.MVVM.Views.Main
 
             if (App.CurrentUser == null)
             {
-                AccountManagmentButton.Visibility = Visibility.Visible;
-                AccountManagmentButton.IsEnabled = true;
+                AccountManagementButton.Visibility = Visibility.Visible;
+                AccountManagementButton.IsEnabled = true;
             }
             else
             {
@@ -29,8 +29,8 @@ namespace BallScanner.MVVM.Views.Main
                         // admin
                         AccountButton.Margin = new Thickness(0, 7, 0, 0);
 
-                        AccountManagmentButton.Visibility = Visibility.Visible;
-                        AccountManagmentButton.IsEnabled = true;
+                        AccountManagementButton.Visibility = Visibility.Visible;
+                        AccountManagementButton.IsEnabled = true;
                         break;
                 }
             }
@@ -39,9 +39,9 @@ namespace BallScanner.MVVM.Views.Main
             {
                 case 0:
                     if (App.CurrentUser == null)
-                        AccountManagmentButton.IsChecked = true;
+                        AccountManagementButton.IsChecked = true;
                     else if (App.CurrentUser._access_level == 1)
-                        AccountManagmentButton.IsChecked = true;
+                        AccountManagementButton.IsChecked = true;
                     else
                     {
                         if (MenuVM.MenuButtonClick.CanExecute("Account"))

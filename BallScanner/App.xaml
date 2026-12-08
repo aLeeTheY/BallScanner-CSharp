@@ -12,7 +12,7 @@
              StartupUri="MVVM/Views/Auth/RootV.xaml"
              Startup="OnStartup"
              Exit="OnExit">
-    
+
     <Application.Resources>
         <ResourceDictionary>
             <ResourceDictionary.MergedDictionaries>
@@ -52,7 +52,7 @@
             <DataTemplate DataType="{x:Type addvm:RegistrationVM}">
                 <addv:RegistrationV />
             </DataTemplate>
-            
+
             <!-- Edit -->
             <DataTemplate DataType="{x:Type evm:RootVM}">
                 <ev:RootV />
@@ -79,15 +79,15 @@
             <DataTemplate DataType="{x:Type mvm:RootVM}">
                 <mv:RootV />
             </DataTemplate>
-            
+
             <DataTemplate DataType="{x:Type mvm:MenuVM}">
                 <mv:MenuV />
             </DataTemplate>
 
-            <DataTemplate DataType="{x:Type mvm:AccountManagmentVM}">
-                <mv:AccountManagmentV />
+            <DataTemplate DataType="{x:Type mvm:AccountManagementVM}">
+                <mv:AccountManagementV />
             </DataTemplate>
-            
+
             <DataTemplate DataType="{x:Type mvm:AccountVM}">
                 <mv:AccountV />
             </DataTemplate>
@@ -114,5 +114,5 @@
 
         </ResourceDictionary>
     </Application.Resources>
-    
+
 </Application>

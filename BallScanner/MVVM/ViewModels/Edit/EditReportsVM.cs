@@ -186,8 +186,8 @@ namespace BallScanner.MVVM.ViewModels.Edit
             if (DocumentsVM.RefreshDataGrid.CanExecute(null))
                 DocumentsVM.RefreshDataGrid.Execute(null);
 
-            if (AccountManagmentVM.RefreshDataGrid.CanExecute(null))
-                AccountManagmentVM.RefreshDataGrid.Execute(null);
+            if (AccountManagementVM.RefreshDataGrid.CanExecute(null))
+                AccountManagementVM.RefreshDataGrid.Execute(null);
         }
 
         private void Delete_Report(object param)

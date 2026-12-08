@@ -11,7 +11,7 @@
     <!-- * Компонент меню -->
     <sys:String x:Key="LangRes_MenuComponent_BlockLabel">Меню</sys:String>
 
-    <sys:String x:Key="LangRes_MenuComponent_AccountManagmentBtn">Администрирование</sys:String>
+    <sys:String x:Key="LangRes_MenuComponent_AccountManagementBtn">Администрирование</sys:String>
     <sys:String x:Key="LangRes_MenuComponent_AccountBtn">Аккаунт</sys:String>
     <sys:String x:Key="LangRes_MenuComponent_ScanBtn">Сканирование</sys:String>
     <sys:String x:Key="LangRes_MenuComponent_CalibrateBtn">Калибровка</sys:String>

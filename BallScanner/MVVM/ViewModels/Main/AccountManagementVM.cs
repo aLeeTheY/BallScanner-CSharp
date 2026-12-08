@@ -11,7 +11,7 @@ using System.Windows.Threading;
 
 namespace BallScanner.MVVM.ViewModels.Main
 {
-    public class AccountManagmentVM : PageVM
+    public class AccountManagementVM : PageVM
     {
         // DispatcherTimer работает в UI-потоке → краша с потоками не будет
         private readonly DispatcherTimer timer;
@@ -66,7 +66,7 @@ namespace BallScanner.MVVM.ViewModels.Main
             }
         }
 
-        public AccountManagmentVM()
+        public AccountManagementVM()
         {
             // Таймер в UI-потоке
             timer = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(400) };

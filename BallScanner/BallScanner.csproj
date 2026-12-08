@@ -174,7 +174,7 @@
     <Compile Include="MVVM\ViewModels\Edit\EditUsersVM.cs" />
     <Compile Include="MVVM\ViewModels\Edit\RootVM.cs" />
     <Compile Include="MVVM\ViewModels\Main\AboutVM.cs" />
-    <Compile Include="MVVM\ViewModels\Main\AccountManagmentVM.cs" />
+    <Compile Include="MVVM\ViewModels\Main\AccountManagementVM.cs" />
     <Compile Include="MVVM\ViewModels\Main\AccountVM.cs" />
     <Compile Include="MVVM\ViewModels\Main\CalibrateVM.cs" />
     <Compile Include="MVVM\ViewModels\Main\DocumentsVM.cs" />
@@ -200,8 +200,8 @@
     <Compile Include="MVVM\Views\Edit\RootV.xaml.cs">
       <DependentUpon>RootV.xaml</DependentUpon>
     </Compile>
-    <Compile Include="MVVM\Views\Main\AccountManagmentV.xaml.cs">
-      <DependentUpon>AccountManagmentV.xaml</DependentUpon>
+    <Compile Include="MVVM\Views\Main\AccountManagementV.xaml.cs">
+      <DependentUpon>AccountManagementV.xaml</DependentUpon>
     </Compile>
     <Compile Include="MVVM\Views\Main\RootV.xaml.cs">
       <DependentUpon>RootV.xaml</DependentUpon>
@@ -260,7 +260,7 @@
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
-    <Page Include="MVVM\Views\Main\AccountManagmentV.xaml">
+    <Page Include="MVVM\Views\Main\AccountManagementV.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>

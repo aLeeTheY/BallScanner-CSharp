@@ -284,8 +284,8 @@ namespace BallScanner.MVVM.ViewModels.Edit
 
         private void RefreshDataGrid()
         {
-            if (AccountManagmentVM.RefreshDataGrid.CanExecute(null))
-                AccountManagmentVM.RefreshDataGrid.Execute(null);
+            if (AccountManagementVM.RefreshDataGrid.CanExecute(null))
+                AccountManagementVM.RefreshDataGrid.Execute(null);
 
             if (DocumentsVM.RefreshDataGrid.CanExecute(null))
                 DocumentsVM.RefreshDataGrid.Execute(null);

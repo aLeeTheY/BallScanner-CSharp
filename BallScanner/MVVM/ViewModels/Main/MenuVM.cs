@@ -8,7 +8,7 @@ namespace BallScanner.MVVM.ViewModels.Main
 {
     public class MenuVM : BaseViewModel
     {
-        private static readonly AccountManagmentVM accountManagmentVM = new AccountManagmentVM();
+        private static readonly AccountManagementVM accountManagementVM = new AccountManagementVM();
         private static readonly AccountVM accountVM = new AccountVM();
         private static readonly ScanVM scanVM = new ScanVM();
         private static readonly CalibrateVM calibrateVM = new CalibrateVM();
@@ -35,10 +35,10 @@ namespace BallScanner.MVVM.ViewModels.Main
             switch (Properties.Settings.Default.SelectedPage)
             {
                 case 0:
-                    if (AccountManagmentVM.RefreshDataGrid.CanExecute(null))
-                        AccountManagmentVM.RefreshDataGrid.Execute(null);
+                    if (AccountManagementVM.RefreshDataGrid.CanExecute(null))
+                        AccountManagementVM.RefreshDataGrid.Execute(null);
 
-                    SelectedPage = accountManagmentVM;
+                    SelectedPage = accountManagementVM;
                     App.WriteMsg2Log("Нажатие на пункт меню \"Администрирование\"", LoggerTypes.INFO);
                     break;
                 case 1:
@@ -81,12 +81,12 @@ namespace BallScanner.MVVM.ViewModels.Main
         {
             string name = param as string;
 
-            if (name == "AccountManagment" /*&& App.CurrentUser._access_level == 0*/)
+            if (name == "AccountManagement" /*&& App.CurrentUser._access_level == 0*/)
             {
-                if (AccountManagmentVM.RefreshDataGrid.CanExecute(null))
-                    AccountManagmentVM.RefreshDataGrid.Execute(null);
+                if (AccountManagementVM.RefreshDataGrid.CanExecute(null))
+                    AccountManagementVM.RefreshDataGrid.Execute(null);
 
-                SelectedPage = accountManagmentVM;
+                SelectedPage = accountManagementVM;
                 App.WriteMsg2Log("Нажатие на пункт меню \"Администрирование\"", LoggerTypes.INFO);
             }
             else if (name == "Account")

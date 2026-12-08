@@ -2,9 +2,9 @@ using System.Windows.Controls;
 
 namespace BallScanner.MVVM.Views.Main
 {
-    public partial class AccountManagmentV : UserControl
+    public partial class AccountManagementV : UserControl
     {
-        public AccountManagmentV()
+        public AccountManagementV()
         {
             InitializeComponent();
         }
