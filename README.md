@@ -605,7 +605,7 @@ _This is the simplest method, requiring no command-line knowledge._
 2. In the program window, open the solution file **`BallScanner-CSharp.sln`**.
 3. After the project initializes, in the top menu select **Build -> Build Solution** (or press `Ctrl+Shift+B`).
 4. When the build completes, click the **Start** button on the top toolbar (or press `F5`).
-5. The application will launch.
+5. The application is running.
 
 ---
 
